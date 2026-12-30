@@ -1,0 +1,53 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/main_menu.gd" id="1"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+script = ExtResource("1")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 80.0
+offset_right = 800.0
+offset_bottom = 140.0
+text = "مادر مبارز - نسخه ۲"
+horizontal_alignment = 1
+
+[node name="CoinsLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 30.0
+offset_right = 240.0
+offset_bottom = 70.0
+text = "سکه: 500"
+
+[node name="StartBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 240.0
+offset_right = 760.0
+offset_bottom = 300.0
+text = "شروع بازی"
+
+[node name="ShopBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 320.0
+offset_right = 760.0
+offset_bottom = 380.0
+text = "فروشگاه سلاح"
+
+[node name="DailyBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 400.0
+offset_right = 760.0
+offset_bottom = 460.0
+text = "سکه رایگان روزانه"
+
+[connection signal="pressed" from="StartBtn" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="ShopBtn" to="." method="_on_shop_pressed"]
+[connection signal="pressed" from="DailyBtn" to="." method="_on_daily_puzzle_pressed"]
